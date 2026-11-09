@@ -2,8 +2,9 @@
 
 A cache for your agent's long browser chores. Repeat tasks replay as one tool call, with no model.
 
-Start with [Getting started](Getting-started).
+Start with [Try it now](Try-it-now), then [Getting started](Getting-started).
 
+- [Try it now](Try-it-now)
 - [Getting started](Getting-started)
 - [How it works](How-it-works)
 - [Routine format](Routine-format)

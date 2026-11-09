@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [Try it now](Try-it-now)
 - [Getting started](Getting-started)
 - [How it works](How-it-works)
 - [Routine format](Routine-format)
